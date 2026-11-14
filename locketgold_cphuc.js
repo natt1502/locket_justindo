@@ -115,17 +115,17 @@ if (ua.includes("Locket")) {
             qualityMbps: 0.9
         }),
         camera_roll: JSON.stringify({
-            gold_max_duration: 10.0,
-            goldMaxDuration: 10.0,
-            video_max_duration: 10.0,
-            videoMaxDuration: 10.0,
-            max_duration: 10.0,
-            maxDuration: 10.0,
-            trim_max_duration: 10.0,
-            trimMaxDuration: 10.0,
-            camera_roll_max_duration: 10.0,
-            quality_mbps: 0.5,
-            qualityMbps: 0.5,
+            gold_max_duration: 30.0,
+            goldMaxDuration: 30.0,
+            video_max_duration: 30.0,
+            videoMaxDuration: 30.0,
+            max_duration: 30.0,
+            maxDuration: 30.0,
+            trim_max_duration: 30.0,
+            trimMaxDuration: 30.0,
+            camera_roll_max_duration: 30.0,
+            quality_mbps: 0.9,
+            qualityMbps: 0.9,
             flash_button: true
         }),
         live_photos: JSON.stringify({
