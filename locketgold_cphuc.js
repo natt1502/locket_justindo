@@ -401,6 +401,7 @@ if (ua.includes("Locket")) {
                 section: "🎨 Decorative by Cao Phúc",
                 items: [
                 // ===== Item gốc (đã đổi ID sang iamcphuc_) =====
+                    { overlay_id: "caption:caophuc_", source: "remote", caption: { background: { colors: ["#0B0C10", "#1F2833", "#2C3E50"] }, icon: { data: "moon.stars.fill", type: "sf_symbol", color: "#C5C6C7" }, max_lines: 1, text: "Cao Phúc", text_color: "#C5C6C7", type: "static_content" } },
                     { overlay_id: "caption:iamcphuc_", source: "remote", caption: { background: { colors: ["#0A0A0A", "#1C1C1C", "#2C2C2C"] }, icon: { data: "eye.fill", type: "sf_symbol", color: "#C0C0C0" }, max_lines: 1, text: "iamcphuc_", text_color: "#C0C0C0", type: "static_content" } },                    
                     { overlay_id: "caption:iamcphuc_tuat", source: "remote", caption: { background: { colors: ["#2C1A0E", "#5D4037", "#D7A86E"] }, icon: { data: "🐕", type: "emoji" }, max_lines: 1, text: "Tuất", text_color: "#FFFFFFE6", type: "static_content" } },
                     { overlay_id: "caption:iamcphuc_snake_vibes", source: "remote", caption: { background: { colors: ["#2E7D32", "#66BB6A"] }, icon: { data: "🐍", type: "emoji" }, max_lines: 1, text: "Snake Vibes", localized_text: { en: "Snake Vibes", vn: "Chất rắn" }, text_color: "#FFFFFFE6", type: "static_content" } },
