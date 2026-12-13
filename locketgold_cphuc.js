@@ -429,6 +429,29 @@ if (ua.includes("Locket")) {
                 ]
             },
             {
+                section: "🔥 Hot Trend",
+                items: [
+                    { overlay_id: "caption:trend_etoet", source: "remote", caption: { background: { colors: ["#FF0000", "#FF6B00"] }, icon: { data: "🆘", type: "emoji" }, max_lines: 1, text: "ét o ét", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_ngong", source: "remote", caption: { background: { colors: ["#FFF176", "#AED581"] }, icon: { data: "🦆", type: "emoji" }, max_lines: 1, text: "ngỏng luôn", text_color: "#33691E", type: "static_content" } },
+                    { overlay_id: "caption:trend_bicgoi", source: "remote", caption: { background: { colors: ["#A8E6CF", "#FFFFFF"] }, icon: { data: "👌", type: "emoji" }, max_lines: 1, text: "bíc gòi", text_color: "#1B5E20", type: "static_content" } },
+                    { overlay_id: "caption:trend_hokbic", source: "remote", caption: { background: { colors: ["#B0BEC5", "#ECEFF1"] }, icon: { data: "🤷", type: "emoji" }, max_lines: 1, text: "hok bíc", text_color: "#37474F", type: "static_content" } },
+                    { overlay_id: "caption:trend_que", source: "remote", caption: { background: { colors: ["#FFAB91", "#FFCCBC"] }, icon: { data: "😳", type: "emoji" }, max_lines: 1, text: "quê xỉu", text_color: "#BF360C", type: "static_content" } },
+                    { overlay_id: "caption:trend_baothu", source: "remote", caption: { background: { colors: ["#D32F2F", "#FFC107"] }, icon: { data: "🚨", type: "emoji" }, max_lines: 1, text: "báo thủ", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_cakhia", source: "remote", caption: { background: { colors: ["#7B1FA2", "#E91E63"] }, icon: { data: "😏", type: "emoji" }, max_lines: 1, text: "cà khịa nhẹ", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_hetcuu", source: "remote", caption: { background: { colors: ["#000000", "#424242"] }, icon: { data: "💀", type: "emoji" }, max_lines: 1, text: "hết cứu", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_toang", source: "remote", caption: { background: { colors: ["#FF3D00", "#FFC107"] }, icon: { data: "💥", type: "emoji" }, max_lines: 1, text: "toang", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_buonngu", source: "remote", caption: { background: { colors: ["#1A237E", "#5E35B1"] }, icon: { data: "😴", type: "emoji" }, max_lines: 1, text: "buồn ngủ", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_tuongtu", source: "remote", caption: { background: { colors: ["#1A2980", "#6A1B9A"] }, icon: { data: "🌙", type: "emoji" }, max_lines: 1, text: "tương tư", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_thattinh", source: "remote", caption: { background: { colors: ["#546E7A", "#B71C1C"] }, icon: { data: "💔", type: "emoji" }, max_lines: 1, text: "thất tình", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_crush", source: "remote", caption: { background: { colors: ["#FF80AB", "#F50057"] }, icon: { data: "💘", type: "emoji" }, max_lines: 1, text: "crush ơi", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_chill", source: "remote", caption: { background: { colors: ["#66BB6A", "#B2DFDB"] }, icon: { data: "🍃", type: "emoji" }, max_lines: 1, text: "chill thôi", text_color: "#1B5E20", type: "static_content" } },
+                    { overlay_id: "caption:trend_online", source: "remote", caption: { background: { colors: ["#0288D1", "#00BCD4"] }, icon: { data: "📱", type: "emoji" }, max_lines: 1, text: "online cả ngày", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_dinh", source: "remote", caption: { background: { colors: ["#000000", "#FFD700"] }, icon: { data: "👑", type: "emoji" }, max_lines: 1, text: "quá đỉnh", text_color: "#FFD700", type: "static_content" } },
+                    { overlay_id: "caption:trend_batons", source: "remote", caption: { background: { colors: ["#8E24AA", "#26C6DA"] }, icon: { data: "🌀", type: "emoji" }, max_lines: 1, text: "bất ổn nhẹ", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:trend_hokcochi", source: "remote", caption: { background: { colors: ["#CFD8DC", "#FFFFFF"] }, icon: { data: "🙅", type: "emoji" }, max_lines: 1, text: "hok có chi", text_color: "#37474F", type: "static_content" } },
+            ]
+            },
+            {
                 section: "🎨 Decorative by Justin",
                 items: [
                     // ===== Lễ hội Việt Nam =====
