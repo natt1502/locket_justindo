@@ -400,7 +400,7 @@ if (ua.includes("Locket")) {
             {
                 section: "🎨 Decorative by Cao Phúc",
                 items: [
-                // ===== Item gốc (đã đổi ID sang iamcphuc_) =====
+                    // ===== Item gốc (đã đổi ID sang iamcphuc_) =====
                     { overlay_id: "caption:caophuc_", source: "remote", caption: { background: { colors: ["#0B0C10", "#1F2833", "#2C3E50"] }, icon: { data: "moon.stars.fill", type: "sf_symbol", color: "#C5C6C7" }, max_lines: 1, text: "Cao Phúc", text_color: "#C5C6C7", type: "static_content" } },
                     { overlay_id: "caption:iamcphuc_", source: "remote", caption: { background: { colors: ["#0A0A0A", "#1C1C1C", "#2C2C2C"] }, icon: { data: "eye.fill", type: "sf_symbol", color: "#C0C0C0" }, max_lines: 1, text: "iamcphuc_", text_color: "#C0C0C0", type: "static_content" } },                    
                     { overlay_id: "caption:iamcphuc_tuat", source: "remote", caption: { background: { colors: ["#2C1A0E", "#5D4037", "#D7A86E"] }, icon: { data: "🐕", type: "emoji" }, max_lines: 1, text: "Tuất", text_color: "#FFFFFFE6", type: "static_content" } },
@@ -449,7 +449,52 @@ if (ua.includes("Locket")) {
                     { overlay_id: "caption:trend_dinh", source: "remote", caption: { background: { colors: ["#000000", "#FFD700"] }, icon: { data: "👑", type: "emoji" }, max_lines: 1, text: "quá đỉnh", text_color: "#FFD700", type: "static_content" } },
                     { overlay_id: "caption:trend_batons", source: "remote", caption: { background: { colors: ["#8E24AA", "#26C6DA"] }, icon: { data: "🌀", type: "emoji" }, max_lines: 1, text: "bất ổn nhẹ", text_color: "#FFFFFF", type: "static_content" } },
                     { overlay_id: "caption:trend_hokcochi", source: "remote", caption: { background: { colors: ["#CFD8DC", "#FFFFFF"] }, icon: { data: "🙅", type: "emoji" }, max_lines: 1, text: "hok có chi", text_color: "#37474F", type: "static_content" } },
-            ]
+                ]
+            },
+            {
+                section: "💬 Lóng & Trend Việt",
+                items: [
+                    // ===== Nhóm 1: Lóng tình yêu (8) =====
+                    { overlay_id: "caption:long_lop", source: "remote", caption: { background: { colors: ["#7B1FA2", "#E91E63"] }, icon: { data: "🛞", type: "emoji" }, max_lines: 1, text: "lốp dự bị", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_loptruong", source: "remote", caption: { background: { colors: ["#4A148C", "#7B1FA2"] }, icon: { data: "👑", type: "emoji" }, max_lines: 1, text: "lốp trưởng", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_michelin", source: "remote", caption: { background: { colors: ["#FFD600", "#FF6D00"] }, icon: { data: "🍩", type: "emoji" }, max_lines: 1, text: "Michelin boy", text_color: "#000000", type: "static_content" } },
+                    { overlay_id: "caption:long_lovisong", source: "remote", caption: { background: { colors: ["#FF1744", "#FF8A65"] }, icon: { data: "📻", type: "emoji" }, max_lines: 1, text: "lò vi sóng", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_redflag", source: "remote", caption: { background: { colors: ["#D50000", "#000000"] }, icon: { data: "🚩", type: "emoji" }, max_lines: 1, text: "red flag", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_greenflag", source: "remote", caption: { background: { colors: ["#00C853", "#69F0AE"] }, icon: { data: "🟢", type: "emoji" }, max_lines: 1, text: "green flag", text_color: "#003D2E", type: "static_content" } },
+                    { overlay_id: "caption:long_simp", source: "remote", caption: { background: { colors: ["#FF8FAB", "#FFC2D1"] }, icon: { data: "🥺", type: "emoji" }, max_lines: 1, text: "simp", text_color: "#8A304F", type: "static_content" } },
+                    { overlay_id: "caption:long_luy", source: "remote", caption: { background: { colors: ["#424242", "#757575"] }, icon: { data: "⛓️", type: "emoji" }, max_lines: 1, text: "lụy", text_color: "#FFFFFF", type: "static_content" } },
+
+                    // ===== Nhóm 2: Tự khịa (6) =====
+                    { overlay_id: "caption:long_hoangtuxichlo", source: "remote", caption: { background: { colors: ["#FFB300", "#F57C00"] }, icon: { data: "🛺", type: "emoji" }, max_lines: 1, text: "hoàng tử xích lô", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_hoangtu", source: "remote", caption: { background: { colors: ["#5D4037", "#BCAAA4"] }, icon: { data: "🤴", type: "emoji" }, max_lines: 1, text: "hoàng tử ổ chuột", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_typhu", source: "remote", caption: { background: { colors: ["#FFD700", "#FFA000"] }, icon: { data: "⏰", type: "emoji" }, max_lines: 1, text: "tỷ phú thời gian", text_color: "#000000", type: "static_content" } },
+                    { overlay_id: "caption:long_daigiagiay", source: "remote", caption: { background: { colors: ["#FAFAFA", "#BDBDBD"] }, icon: { data: "📄", type: "emoji" }, max_lines: 1, text: "đại gia giấy", text_color: "#212121", type: "static_content" } },
+                    { overlay_id: "caption:long_ngheovui", source: "remote", caption: { background: { colors: ["#8D6E63", "#D7CCC8"] }, icon: { data: "🎉", type: "emoji" }, max_lines: 1, text: "nghèo mà vui", text_color: "#3E2723", type: "static_content" } },
+                    { overlay_id: "caption:long_viem", source: "remote", caption: { background: { colors: ["#795548", "#A1887F"] }, icon: { data: "🪙", type: "emoji" }, max_lines: 1, text: "viêm màng túi", text_color: "#FFFFFF", type: "static_content" } },
+
+                    // ===== Nhóm 3: Chơi chữ (4) =====
+                    { overlay_id: "caption:long_thieuvang", source: "remote", caption: { background: { colors: ["#FFD700", "#FFA000"] }, icon: { data: "💍", type: "emoji" }, max_lines: 1, text: "Thiếu vàng là nợ, thiếu vợ là nàng", text_color: "#000000", type: "static_content" } },
+                    { overlay_id: "caption:long_bonghoa", source: "remote", caption: { background: { colors: ["#FF80AB", "#F50057"] }, icon: { data: "🌺", type: "emoji" }, max_lines: 1, text: "Đừng khinh thường bông hoa chưa nở", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_maisat", source: "remote", caption: { background: { colors: ["#546E7A", "#90A4AE"] }, icon: { data: "⚔️", type: "emoji" }, max_lines: 1, text: "Có công mài sắt có ngày... mòn sắt", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_nuoctreo", source: "remote", caption: { background: { colors: ["#0288D1", "#4FC3F7"] }, icon: { data: "💦", type: "emoji" }, max_lines: 1, text: "Nước đến chân mới nhảy, nhảy xong thì té", text_color: "#FFFFFF", type: "static_content" } },
+
+                    // ===== Nhóm 4: Bất lực viral (6) =====
+                    { overlay_id: "caption:long_chua", source: "remote", caption: { background: { colors: ["#8D6E63", "#D7CCC8"] }, icon: { data: "🙏", type: "emoji" }, max_lines: 1, text: "đi chùa không biết lạy ai", text_color: "#3E2723", type: "static_content" } },
+                    { overlay_id: "caption:long_etoet", source: "remote", caption: { background: { colors: ["#FF0000", "#FF6B00"] }, icon: { data: "🆘", type: "emoji" }, max_lines: 1, text: "ét o ét", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_hetcuu", source: "remote", caption: { background: { colors: ["#000000", "#424242"] }, icon: { data: "💀", type: "emoji" }, max_lines: 1, text: "hết cứu", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_toang", source: "remote", caption: { background: { colors: ["#FF3D00", "#FFC107"] }, icon: { data: "💥", type: "emoji" }, max_lines: 1, text: "toang", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_ngong", source: "remote", caption: { background: { colors: ["#FFF176", "#AED581"] }, icon: { data: "🦆", type: "emoji" }, max_lines: 1, text: "ngỏng luôn", text_color: "#33691E", type: "static_content" } },
+                    { overlay_id: "caption:long_xongphim", source: "remote", caption: { background: { colors: ["#000000", "#D50000"] }, icon: { data: "🎬", type: "emoji" }, max_lines: 1, text: "xong phim", text_color: "#FFFFFF", type: "static_content" } },
+
+                    // ===== Nhóm 5: Câu viral (7) =====
+                    { overlay_id: "caption:long_hdpe", source: "remote", caption: { background: { colors: ["#1B5E20", "#66BB6A"] }, icon: { data: "👍", type: "emoji" }, max_lines: 1, text: "HDPE thì ngon luôn", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_dago", source: "remote", caption: { background: { colors: ["#5D4037", "#BCAAA4"] }, icon: { data: "🪵", type: "emoji" }, max_lines: 1, text: "Dạ gỗ xà cừ ạ", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_aihoi", source: "remote", caption: { background: { colors: ["#F44336", "#FF7043"] }, icon: { data: "❓", type: "emoji" }, max_lines: 1, text: "Ai hỏi?", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_uaalo", source: "remote", caption: { background: { colors: ["#FF6F00", "#FFC107"] }, icon: { data: "📞", type: "emoji" }, max_lines: 1, text: "ủa alo?", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_ha", source: "remote", caption: { background: { colors: ["#FFEB3B", "#FFC107"] }, icon: { data: "😳", type: "emoji" }, max_lines: 1, text: "Hả?", text_color: "#000000", type: "static_content" } },
+                    { overlay_id: "caption:long_bietroi", source: "remote", caption: { background: { colors: ["#455A64", "#78909C"] }, icon: { data: "😩", type: "emoji" }, max_lines: 1, text: "Biết rồi khổ lắm nói mãi", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:long_matwifi", source: "remote", caption: { background: { colors: ["#455A64", "#263238"] }, icon: { data: "🛜", type: "emoji" }, max_lines: 1, text: "mất wifi = mất não", text_color: "#FFFFFF", type: "static_content" } },
+                ]
             },
             {
                 section: "🎨 Decorative by Justin",
