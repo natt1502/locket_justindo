@@ -1,22 +1,5 @@
-// ========= ID ========= //
-// Locket: Gold + Filter Pack
-// @natt1502 (Cao Phúc)
-
 var ua = $request.headers["User-Agent"] || $request.headers["user-agent"] || "";
-
-// Chỉ can thiệp app Locket, tránh ảnh hưởng app khác dùng chung RevenueCat
-if (!ua.includes("Locket")) {
-    $done({ body: $response.body });
-    return;
-}
-
-var obj;
-try {
-    obj = JSON.parse($response.body);
-} catch (e) {
-    $done({ body: $response.body });
-    return;
-}
+var obj = JSON.parse($response.body);
 
 obj.Attention = "Chào mừng bạn đã đến Locket Gold của Cao Phúc!";
 
@@ -57,12 +40,10 @@ obj.subscriber = obj.subscriber || {};
 obj.subscriber.subscriptions = obj.subscriber.subscriptions || {};
 obj.subscriber.entitlements = obj.subscriber.entitlements || {};
 
-// 1. GOLD
 var goldProduct = "locket_1600_1y";
 obj.subscriber.subscriptions[goldProduct] = makeSub(goldProduct, 399000.0, "VND");
 obj.subscriber.entitlements["Gold"] = makeEnt(goldProduct);
 
-// 2. FILTER PACK
 var pack10Product = "com.locket.Locket.FilterPack_10Photos_400";
 obj.subscriber.subscriptions[pack10Product] = makeSub(pack10Product, 0.0, "USD");
 obj.subscriber.entitlements["effect_pack_10"] = makeEnt(pack10Product);
